@@ -1,1 +1,1 @@
-{"name":"Project OUTpass","short_name":"OUTpass","start_url":"./","scope":"./","display":"fullscreen","theme_color":"#f44336","background_color":"#efefef","icons":[{"src":"icon192.png","sizes":"192x192","type":"image/png"},{"src":"icon512.png","sizes":"512x512","type":"image/png"}]}
+{"name":"Project OUTpass","short_name":"OUTpass","start_url":"./","scope":"./","display":"standalone","theme_color":"#f44336","background_color":"#efefef","icons":[{"src":"icon192.png","sizes":"192x192","type":"image/png"},{"src":"icon512.png","sizes":"512x512","type":"image/png"}]}
