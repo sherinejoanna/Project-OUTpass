@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+html{background:#ddd;font-size:min(1vw,5.4px)}
+body{margin:auto;max-width:540px;min-height:100dvh;background:#efefef;color:#222;font:4.07rem/1 "Century Gothic","Avenir Next","Trebuchet MS",sans-serif}
+header{position:sticky;top:0;z-index:2;background:#f44336;color:white;box-shadow:0 .55rem 1rem #0001}
+.avatar,.code{background:url(reference.png) no-repeat;background-size:100rem auto}
+nav,section div,.open,button,.send{display:flex;align-items:center}
+nav{height:13.89rem;font-size:5.18rem}
+button,.send{justify-content:center;color:white;background:none;border:0;width:14.8rem;height:100%;padding:0;margin-right:3.9rem;cursor:pointer}
+svg{width:5.6rem}
+.send{display:none;margin:0 0 0 auto;width:12.6rem}
+.card .send{display:flex}
+section,article,dl{margin:0 2.22rem;border-bottom:.25rem solid #ccc}
+section{padding:2.22rem 0}
+section div{height:7.69rem}
+label,dt{color:#929292;font-size:3.52rem}
+label{width:23.7rem;cursor:inherit}
+.avatar{display:block;width:31.48rem;height:31.48rem;background-position:-34.26rem -58.15rem;border-radius:50%}
+section .avatar{width:6.3rem;height:6.3rem;background-size:20rem auto;background-position:-6.85rem -11.63rem;margin-right:2.2rem}
+.open{padding-left:2.22rem;height:10.55rem;border-bottom:.3rem solid #ccc;text-decoration:none;color:#51a6df}
+.open svg{width:7.78rem;margin-left:2.4rem}
+article{padding-top:1.85rem;font-size:3.52rem;line-height:3.7rem}
+.stage{position:relative;display:grid;grid-template-columns:51.1rem auto;min-height:18.65rem;padding-left:.95rem}
+.stage>div:first-child{padding-left:3.3rem}
+.stage:first-child{min-height:11.48rem}
+.stage:last-child{min-height:21rem}
+.stage:before,.stage:not(:last-child):after{content:"";position:absolute;background:#555}
+.stage:before{width:2.1rem;height:2.1rem;top:.2rem;border-radius:50%}
+.stage:not(:last-child):after{left:.91rem;width:.24rem;top:2rem;bottom:.75rem}
+small{display:block;color:#929292;font-size:3.14rem;margin-top:.7rem}
+aside{color:#459edb;margin-top:3rem}
+.approved{color:#18ad48}
+.stage:nth-child(2) .approved:first-line{text-decoration:underline}
+dl{padding-top:4.15rem}
+dt{line-height:4rem}
+dd{margin:2.22rem 0 5.55rem;line-height:4.15rem}
+dd:last-child{margin-bottom:2.2rem}
+.card{background:#fafafa;color:#080808}
+.card main{min-height:calc(100dvh - 13.89rem);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:3.52rem;line-height:6rem;padding:5rem 0 9rem}
+h1{font-size:4.8rem;font-weight:400;margin:1.5rem 0 .6rem}
+.code{width:52.22rem;height:52.22rem;background-position:-23.89rem -125.37rem;margin-top:3.25rem}
