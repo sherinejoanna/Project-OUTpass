@@ -40,3 +40,9 @@ if(card){
     ${status?`<div class="approved">${status}<small>${end}</small></div>`:''}</div>`).join('')}</article>
     <dl>${[['Name',pass.name],['Roll Number',pass.roll],...pass.fields].map(([key,value])=>`<dt>${key}</dt><dd>${value??pass.department}</dd>`).join('')}</dl>`
 }
+const root=document.documentElement
+window.addEventListener('load',()=>{
+  if(matchMedia('(pointer:coarse) and (display-mode:browser)').matches &&
+     !location.hash && !scrollY && root.scrollHeight>innerHeight &&
+     performance.getEntriesByType('navigation')[0]?.type==='navigate') window.scrollTo(0,1)
+})
